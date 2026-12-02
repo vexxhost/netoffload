@@ -1,13 +1,13 @@
 module github.com/vexxhost/netoffload
 
-go 1.25.0
+go 1.26.0
 
 require (
 	github.com/k8snetworkplumbingwg/sriovnet v1.3.0
 	github.com/klauspost/cpuid/v2 v2.4.2
 	github.com/ovn-org/libovsdb v0.6.1-0.20230628132214-745dea0a69ec
 	github.com/safchain/ethtool v0.7.0
-	github.com/spf13/afero v1.15.0
+	github.com/spf13/afero v1.16.1
 	github.com/spf13/cobra v1.10.2
 	github.com/stretchr/testify v1.12.1
 	github.com/u-root/u-root v0.16.0
@@ -36,7 +36,7 @@ require (
 	github.com/vishvananda/netns v0.0.5 // indirect
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
 	golang.org/x/sys v0.41.0 // indirect
-	golang.org/x/text v0.31.0 // indirect
+	golang.org/x/text v0.42.0 // indirect
 	google.golang.org/protobuf v1.33.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
