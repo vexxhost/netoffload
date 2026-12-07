@@ -24,7 +24,7 @@ jobs:
         with:
           egress-policy: audit
 
-      - uses: vexxhost/docker-atmosphere/.github/actions/build-image@68c03a9f4ec968460def6749f1458381f33b4996 # main
+      - uses: vexxhost/docker-atmosphere/.github/actions/build-image@476594ce80570ebdcfc741e272d94543ff8422fa # main
         with:
           image-name: netoffload
           push: ${{ github.event_name != 'pull_request' }}
